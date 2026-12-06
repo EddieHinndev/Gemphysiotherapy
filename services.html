@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore physiotherapy, rehabilitation and wellness services at Gem Physiotherapy and Wellness Clinic.">
+
+    <title>Our Services | Gem Physiotherapy and Wellness Clinic</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .page-banner {
+            background: #1018e8;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .page-banner h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .service-card {
+            border: 1px solid #e9edf4;
+            border-radius: 12px;
+            padding: 30px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.09);
+        }
+
+        .service-icon {
+            width: 65px;
+            height: 65px;
+            background: #eef0ff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+        }
+
+        .service-card h3 {
+            color: #1018e8;
+            margin: 20px 0 10px;
+        }
+
+        .service-card p {
+            color: #687386;
+            font-size: 14px;
+            min-height: 75px;
+            margin-bottom: 20px;
+        }
+
+        .service-card a {
+            color: #ed0808;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .service-card a:hover {
+            text-decoration: underline;
+        }
+
+        .service-note {
+            background: #f0fff0;
+            border-left: 4px solid #00c900;
+            padding: 20px;
+            margin-top: 35px;
+            border-radius: 6px;
+        }
+
+        @media(max-width: 800px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo.webp" alt="Gem Physiotherapy Logo">
+            <div class="logo-text">
+                GEM PHYSIOTHERAPY
+                <span>AND WELLNESS CLINIC</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="booking.html">Book Appointment</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+
+<section class="page-banner">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Supporting movement, recovery and better living.</p>
+    </div>
+</section>
+
+<section class="section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="tagline">How We Can Help</span>
+            <h2>Physiotherapy & Wellness Services</h2>
+            <p>Explore our areas of care and request an appointment.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🏃</div>
+                <h3>Physical Rehabilitation</h3>
+                <p>
+                    Rehabilitation support focused on improving
+                    physical function, strength and mobility.
+                </p>
+                <a href="booking.html?service=Physical%20Rehabilitation">
+                    Book This Service →
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💪</div>
+                <h3>Musculoskeletal Physiotherapy</h3>
+                <p>
+                    Assessment and treatment support for
+                    muscle, joint and movement-related conditions.
+                </p>
+                <a href="booking.html?service=Musculoskeletal%20Physiotherapy">
+                    Book This Service →
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">⚽</div>
+                <h3>Sports Injury Rehabilitation</h3>
+                <p>
+                    Rehabilitation support for individuals
+                    recovering from sports-related injuries.
+                </p>
+                <a href="booking.html?service=Sports%20Injury%20Rehabilitation">
+                    Book This Service →
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🧍</div>
+                <h3>Posture & Movement Care</h3>
+                <p>
+                    Support for posture, movement patterns
+                    and physical function.
+                </p>
+                <a href="booking.html?service=Posture%20and%20Movement%20Care">
+                    Book This Service →
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">❤️</div>
+                <h3>Wellness & Exercise Therapy</h3>
+                <p>
+                    Guided physical activity and exercise
+                    support for overall physical wellbeing.
+                </p>
+                <a href="booking.html?service=Wellness%20and%20Exercise%20Therapy">
+                    Book This Service →
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🩺</div>
+                <h3>Physiotherapy Assessment</h3>
+                <p>
+                    An initial assessment to understand
+                    individual concerns and discuss suitable care.
+                </p>
+                <a href="booking.html?service=Physiotherapy%20Assessment">
+                    Book This Service →
+                </a>
+            </div>
+
+        </div>
+
+        <div class="service-note">
+            <strong>Need assistance choosing a service?</strong>
+            <p>Book an initial assessment so the clinic can help determine an appropriate care plan.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="booking-banner">
+            <h2>Your Journey to Better Health Starts Here</h2>
+
+            <p>Schedule an appointment with Gem Physiotherapy and Wellness Clinic.</p>
+
+            <a href="booking.html" class="btn btn-red">
+                Book An Appointment
+            </a>
+        </div>
+
+    </div>
+</section>
+<a
+    href="https://wa.me/254185009491?text=Hello%20Gem%20Physiotherapy%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+    class="floating-whatsapp"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Gem Physiotherapy on WhatsApp"
+>
+    <span class="whatsapp-icon">☏</span>
+    <span>Chat with us</span>
+</a>
+<footer>
+    <div class="container footer-content">
+
+        <div>
+            <h3>Gem Physiotherapy</h3>
+            <p>And Wellness Clinic</p>
+        </div>
+
+        <div>
+            <p>Professional Care. Better Movement. Better Living.</p>
+            <p>&copy; 2026 Gem Physiotherapy and Wellness Clinic.</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
