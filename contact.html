@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Contact Gem Physiotherapy and Wellness Clinic for physiotherapy services, enquiries and appointments.">
+    <meta name="description" content="Contact Gem Physiotherapy and Wellness Clinic at Kose Heights, Hurlingham, Argwings Kodhek Road, Nairobi.">
 
     <title>Contact Us | Gem Physiotherapy and Wellness Clinic</title>
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -139,6 +139,77 @@
             font-size: 16px;
         }
 
+        /* LOCATION SECTION */
+
+        .location-section {
+            padding: 65px 20px;
+            background: white;
+        }
+
+        .location-container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .location-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .location-heading h2 {
+            color: var(--blue);
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .location-heading p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .location-card {
+            background: #f7f8fc;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+        }
+
+        .location-details {
+            padding: 25px;
+        }
+
+        .location-details h3 {
+            color: var(--blue);
+            margin-bottom: 10px;
+        }
+
+        .location-details p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .map-frame {
+            width: 100%;
+            height: 420px;
+            border: 0;
+            display: block;
+        }
+
+        .directions-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 13px 22px;
+            background: var(--blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: 700;
+        }
+
+        .directions-btn:hover {
+            opacity: 0.9;
+        }
+
         .contact-cta {
             text-align: center;
             padding: 55px 20px;
@@ -163,18 +234,26 @@
             .page-banner h1 {
                 font-size: 30px;
             }
+
+            .location-heading h2 {
+                font-size: 26px;
+            }
+
+            .map-frame {
+                height: 320px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-
 <header>
     <div class="container navbar">
 
         <a href="index.html" class="logo">
-          <img src="logo.webp" alt="Gem Physiotherapy Logo">
+            <img src="logo.webp" alt="Gem Physiotherapy Logo">
+
             <div class="logo-text">
                 GEM PHYSIOTHERAPY
                 <span>AND WELLNESS CLINIC</span>
@@ -202,17 +281,19 @@
     </div>
 </header>
 
+<!-- PAGE BANNER -->
 
 <section class="page-banner">
     <h1>Contact Us</h1>
     <p>We are here to help you take the next step towards better health and mobility.</p>
 </section>
 
+<!-- CONTACT SECTION -->
+
 <section class="contact-section">
 
     <div class="contact-layout">
 
-        <!-- CLINIC CONTACT DETAILS -->
         <div class="contact-card">
 
             <h2>Get in Touch</h2>
@@ -259,6 +340,7 @@
         </div>
 
         <!-- CONTACT FORM -->
+
         <div class="contact-form-card">
 
             <h2>Send Us a Message</h2>
@@ -272,34 +354,25 @@
 
                 <div class="form-group">
                     <label for="contactName">Your Name *</label>
-
-                    <input
-                        type="text"
-                        id="contactName"
-                        placeholder="Enter your name"
-                        required
-                    >
+                    <input type="text"
+                           id="contactName"
+                           placeholder="Enter your name"
+                           required>
                 </div>
 
                 <div class="form-group">
                     <label for="contactPhone">Phone Number *</label>
-
-                    <input
-                        type="tel"
-                        id="contactPhone"
-                        placeholder="Enter your phone number"
-                        required
-                    >
+                    <input type="tel"
+                           id="contactPhone"
+                           placeholder="Enter your phone number"
+                           required>
                 </div>
 
                 <div class="form-group">
                     <label for="contactMessage">Your Message *</label>
-
-                    <textarea
-                        id="contactMessage"
-                        placeholder="How can we help you?"
-                        required
-                    ></textarea>
+                    <textarea id="contactMessage"
+                              placeholder="How can we help you?"
+                              required></textarea>
                 </div>
 
                 <button type="submit" class="btn btn-red contact-submit">
@@ -313,6 +386,60 @@
     </div>
 
 </section>
+
+<!-- GOOGLE MAPS LOCATION -->
+
+<section class="location-section">
+
+    <div class="location-container">
+
+        <div class="location-heading">
+            <h2>Find Us on Google Maps</h2>
+
+            <p>
+                Visit Gem Physiotherapy and Wellness Clinic at our location
+                in Hurlingham, Nairobi.
+            </p>
+        </div>
+
+        <div class="location-card">
+
+            <div class="location-details">
+
+                <h3>Gem Physiotherapy and Wellness Clinic</h3>
+
+                <p>
+                    <strong>Location:</strong><br>
+                    Kose Heights, Hurlingham,<br>
+                    Argwings Kodhek Road, Nairobi, Kenya.
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Kose+Heights%2C+Argwings+Kodhek+Road%2C+Hurlingham%2C+Nairobi%2C+Kenya"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="directions-btn">
+                    Get Directions on Google Maps
+                </a>
+
+            </div>
+
+            <iframe
+                class="map-frame"
+                src="https://maps.google.com/maps?q=Kose%20Heights%2C%20Argwings%20Kodhek%20Road%2C%20Hurlingham%2C%20Nairobi%2C%20Kenya&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                title="Gem Physiotherapy and Wellness Clinic location at Kose Heights, Hurlingham, Nairobi">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
 
 <section class="contact-cta">
 
@@ -329,16 +456,23 @@
     </a>
 
 </section>
+
+<!-- FLOATING WHATSAPP -->
+
 <a
     href="https://wa.me/254185009491?text=Hello%20Gem%20Physiotherapy%2C%20I%20would%20like%20to%20make%20an%20enquiry."
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with Gem Physiotherapy on WhatsApp"
->
+    aria-label="Chat with Gem Physiotherapy on WhatsApp">
+
     <span class="whatsapp-icon">☏</span>
     <span>Chat with us</span>
+
 </a>
+
+<!-- FOOTER -->
+
 <footer>
     <div class="container footer-content">
 
@@ -348,15 +482,28 @@
         </div>
 
         <div>
-            <p>Phone: <a href="tel:+254185009491">+254 185 009 491</a></p>
-            <p>Email: <a href="mailto:gemwellness5@gmail.com">gemwellness5@gmail.com</a></p>
-            <p>&copy; 2026 Gem Physiotherapy and Wellness Clinic. All rights reserved.</p>
+            <p>Phone:
+                <a href="tel:+254185009491">
+                    +254 185 009 491
+                </a>
+            </p>
+
+            <p>Email:
+                <a href="mailto:gemwellness5@gmail.com">
+                    gemwellness5@gmail.com
+                </a>
+            </p>
+
+            <p>
+                &copy; 2026 Gem Physiotherapy and Wellness Clinic.
+                All rights reserved.
+            </p>
         </div>
 
     </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
