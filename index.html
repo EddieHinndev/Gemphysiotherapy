@@ -10,48 +10,147 @@
     <title>Gem Physiotherapy and Wellness Clinic</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- MOBILE NAVIGATION FIX -->
+    <style>
+        .navbar {
+            position: relative;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1002;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 27px;
+            height: 3px;
+            background: var(--dark, #172033);
+            margin: 5px 0;
+            border-radius: 3px;
+            transition: 0.3s ease;
+        }
+
+        @media screen and (max-width: 768px) {
+
+            .navbar {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none !important;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                width: 100%;
+                background: #ffffff;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 12px 20px;
+                box-sizing: border-box;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+                z-index: 1001;
+            }
+
+            .nav-links.active {
+                display: flex !important;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 14px 10px;
+                color: #172033;
+                text-decoration: none;
+                border-bottom: 1px solid #eeeeee;
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
+            }
+
+            /* Hamburger animation */
+
+            .menu-toggle.active span:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .menu-toggle.active span:nth-child(2) {
+                opacity: 0;
+            }
+
+            .menu-toggle.active span:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+        }
+    </style>
+
 </head>
 
 <body>
 
+<!-- HEADER -->
 
 <header>
     <div class="container navbar">
 
         <a href="index.html" class="logo">
-        <img src="logo.webp" alt="Gem Physiotherapy Logo">
+
+            <img src="logo.webp" alt="Gem Physiotherapy Logo">
+
             <div class="logo-text">
                 GEM PHYSIOTHERAPY
                 <span>AND WELLNESS CLINIC</span>
             </div>
+
         </a>
 
         <button class="menu-toggle"
                 id="menuToggle"
+                type="button"
                 aria-label="Open navigation menu"
                 aria-expanded="false"
                 aria-controls="navLinks">
+
             <span></span>
             <span></span>
             <span></span>
+
         </button>
 
         <nav class="nav-links" id="navLinks">
+
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="services.html">Services</a>
             <a href="booking.html">Book Appointment</a>
             <a href="contact.html">Contact</a>
+
         </nav>
 
     </div>
 </header>
 
 
+<!-- HERO SECTION -->
+
 <section class="hero">
+
     <div class="container hero-content">
 
         <div>
+
             <span class="tagline">Your Health, Our Priority</span>
 
             <h1>
@@ -72,55 +171,94 @@
             <a href="services.html" class="btn btn-blue">
                 Our Services
             </a>
+
         </div>
 
         <div class="hero-image">
+
             <img
                 src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85"
                 alt="Healthcare professional supporting a patient">
+
         </div>
 
     </div>
+
 </section>
 
+
+<!-- SERVICES SECTION -->
+
 <section class="section">
+
     <div class="container">
 
         <div class="section-heading">
+
             <span class="tagline">What We Offer</span>
+
             <h2>Our Services</h2>
+
             <p>Supporting your recovery, mobility and wellness.</p>
+
         </div>
 
         <div class="services-grid">
 
             <div class="service-card">
+
                 <div class="service-icon">🏃</div>
+
                 <h3>Physical Rehabilitation</h3>
-                <p>Personalized rehabilitation support to help restore movement and function.</p>
+
+                <p>
+                    Personalized rehabilitation support to help
+                    restore movement and function.
+                </p>
+
             </div>
 
             <div class="service-card">
+
                 <div class="service-icon">💪</div>
+
                 <h3>Musculoskeletal Therapy</h3>
-                <p>Assessment and treatment support for muscle and joint conditions.</p>
+
+                <p>
+                    Assessment and treatment support for
+                    muscle and joint conditions.
+                </p>
+
             </div>
 
             <div class="service-card">
+
                 <div class="service-icon">🌿</div>
+
                 <h3>Wellness Services</h3>
-                <p>Supporting healthy movement, physical wellbeing and quality of life.</p>
+
+                <p>
+                    Supporting healthy movement, physical wellbeing
+                    and quality of life.
+                </p>
+
             </div>
 
         </div>
 
     </div>
+
 </section>
 
+
+<!-- BOOKING BANNER -->
+
 <section class="section">
+
     <div class="container">
 
         <div class="booking-banner">
+
             <h2>Ready to Start Your Recovery?</h2>
 
             <p>
@@ -131,21 +269,33 @@
             <a href="booking.html" class="btn btn-red">
                 Book Your Appointment
             </a>
+
         </div>
 
     </div>
+
 </section>
+
+
+<!-- FLOATING WHATSAPP -->
+
 <a
     href="https://wa.me/254185009491?text=Hello%20Gem%20Physiotherapy%2C%20I%20would%20like%20to%20make%20an%20enquiry."
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with Gem Physiotherapy on WhatsApp"
->
+    aria-label="Chat with Gem Physiotherapy on WhatsApp">
+
     <span class="whatsapp-icon">☏</span>
     <span>Chat with us</span>
+
 </a>
+
+
+<!-- FOOTER -->
+
 <footer>
+
     <div class="container footer-content">
 
         <div>
@@ -159,9 +309,74 @@
         </div>
 
     </div>
+
 </footer>
 
-<script src="js/script.js"></script>
+
+<!-- WORKING MOBILE HAMBURGER JAVASCRIPT -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    if (!menuToggle || !navLinks) return;
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = navLinks.classList.toggle("active");
+
+        menuToggle.classList.toggle("active", isOpen);
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    // Close menu after selecting a page
+
+    navLinks.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+
+            menuToggle.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.setAttribute(
+                "aria-label",
+                "Open navigation menu"
+            );
+
+        });
+
+    });
+
+    // Close menu when screen returns to desktop size
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 768) {
+
+            navLinks.classList.remove("active");
+
+            menuToggle.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        }
+
+    });
+
+});
+</script>
 
 </body>
 </html>
