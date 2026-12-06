@@ -5,17 +5,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Learn about Gem Physiotherapy and Wellness Clinic and our commitment to quality physiotherapy and wellness care.">
+    <meta name="description" content="Learn about Gem Physiotherapy and Wellness Clinic, our experienced physiotherapist, mission, vision and commitment to quality physiotherapy and wellness care in Nairobi.">
 
     <title>About Us | Gem Physiotherapy and Wellness Clinic</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
+
+        /* PAGE BANNER */
+
         .page-banner {
             background: #1018e8;
             color: white;
-            padding: 65px 0;
+            padding: 65px 20px;
             text-align: center;
         }
 
@@ -23,6 +30,12 @@
             font-size: 38px;
             margin-bottom: 10px;
         }
+
+        .page-banner p {
+            line-height: 1.7;
+        }
+
+        /* ABOUT SECTION */
 
         .about-layout {
             display: grid;
@@ -36,6 +49,7 @@
             height: 390px;
             object-fit: cover;
             border-radius: 14px;
+            display: block;
         }
 
         .about-text h2 {
@@ -46,8 +60,11 @@
 
         .about-text p {
             color: #687386;
+            line-height: 1.8;
             margin-bottom: 16px;
         }
+
+        /* VALUES */
 
         .values-grid {
             display: grid;
@@ -61,6 +78,12 @@
             padding: 25px;
             border-radius: 10px;
             border-bottom: 4px solid #1018e8;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
         }
 
         .value-card:nth-child(2) {
@@ -72,39 +95,108 @@
         }
 
         .value-card h3 {
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             color: #172033;
+            font-size: 21px;
         }
 
         .value-card p {
             font-size: 14px;
             color: #687386;
+            line-height: 1.8;
         }
 
+        /* SECTION HEADING */
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            color: #1018e8;
+            font-size: 30px;
+            margin-top: 10px;
+        }
+
+        /* BOOKING CTA */
+
+        .booking-banner {
+            background: #1018e8;
+            color: white;
+            text-align: center;
+            padding: 45px 25px;
+            border-radius: 14px;
+        }
+
+        .booking-banner h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .booking-banner p {
+            margin-bottom: 22px;
+            line-height: 1.7;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
         @media(max-width: 800px) {
+
             .about-layout {
                 grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .about-image img {
+                height: 300px;
+            }
+
+            .about-text h2 {
+                font-size: 26px;
             }
 
             .values-grid {
                 grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .page-banner {
+                padding: 50px 20px;
+            }
+
+            .page-banner h1 {
+                font-size: 30px;
+            }
+
+            .section-heading h2 {
+                font-size: 25px;
+            }
+
+            .booking-banner h2 {
+                font-size: 25px;
             }
         }
+
     </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
 
 <header>
     <div class="container navbar">
 
         <a href="index.html" class="logo">
-            <img src="images/logo.webp" alt="Gem Physiotherapy Logo">
+
+            <img src="logo.webp" alt="Gem Physiotherapy Logo">
+
             <div class="logo-text">
                 GEM PHYSIOTHERAPY
                 <span>AND WELLNESS CLINIC</span>
             </div>
+
         </a>
 
         <button class="menu-toggle"
@@ -112,37 +204,55 @@
                 aria-label="Open navigation menu"
                 aria-expanded="false"
                 aria-controls="navLinks">
+
             <span></span>
             <span></span>
             <span></span>
+
         </button>
 
         <nav class="nav-links" id="navLinks">
+
             <a href="index.html">Home</a>
-            <a href="about.html">About Us</a>
+            <a href="about.html" class="active">About Us</a>
             <a href="services.html">Services</a>
             <a href="booking.html">Book Appointment</a>
             <a href="contact.html">Contact</a>
+
         </nav>
 
     </div>
 </header>
 
+<!-- PAGE BANNER -->
 
 <section class="page-banner">
+
     <div class="container">
+
         <h1>About Gem Physiotherapy</h1>
-        <p>Committed to your movement, recovery and wellbeing.</p>
+
+        <p>
+            Committed to your movement, recovery and wellbeing.
+        </p>
+
     </div>
+
 </section>
 
+<!-- ABOUT US -->
+
 <section class="section">
+
     <div class="container about-layout">
 
         <div class="about-image">
+
             <img
                 src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1000&q=85"
-                alt="Healthcare professional providing patient care">
+                alt="Healthcare professional providing patient care"
+                loading="lazy">
+
         </div>
 
         <div class="about-text">
@@ -156,10 +266,8 @@
             </p>
 
             <p>
-              Led by an experienced physiotherapist with over 15 years of experience and specialised training in orthopaedic manual therapy, the clinic provides personalised care for individuals experiencing muscle, joint, nerve and movement-related conditions.
+                Led by an experienced physiotherapist with over 15 years of experience and specialised training in orthopaedic manual therapy, the clinic provides personalised care for individuals experiencing muscle, joint, nerve and movement-related conditions.
             </p>
-
-           
 
             <a href="booking.html" class="btn btn-red">
                 Book An Appointment
@@ -168,39 +276,53 @@
         </div>
 
     </div>
+
 </section>
+
+<!-- MISSION VISION AND VALUES -->
 
 <section class="section" style="background:#f6f8fc;">
 
     <div class="container">
 
         <div class="section-heading">
+
             <span class="tagline">What Guides Us</span>
+
             <h2>Our Mission, Vision & Values</h2>
+
         </div>
 
         <div class="values-grid">
 
             <div class="value-card">
+
                 <h3>Our Mission</h3>
+
                 <p>
-                   To provide quality, affordable and evidence-based physiotherapy and wellness services that relieve pain, restore movement, improve physical function and enhance the quality of life of our clients through personalised patient-centred care.
+                    To provide quality, affordable and evidence-based physiotherapy and wellness services that relieve pain, restore movement, improve physical function and enhance the quality of life of our clients through personalised patient-centred care.
                 </p>
+
             </div>
 
             <div class="value-card">
+
                 <h3>Our Vision</h3>
+
                 <p>
-                  To become a trusted leading physiotherapy and wellness clinic, empowering individuals and communities to live healthier, active, pain-free and independent lives.
+                    To become a trusted leading physiotherapy and wellness clinic, empowering individuals and communities to live healthier, active, pain-free and independent lives.
                 </p>
+
             </div>
 
             <div class="value-card">
+
                 <h3>Our Values</h3>
+
                 <p>
-                    Compassion, professionalism, respect,
-                    integrity and commitment to patient-centred care.
+                    Compassion, professionalism, respect, integrity and commitment to patient-centred care.
                 </p>
+
             </div>
 
         </div>
@@ -209,7 +331,10 @@
 
 </section>
 
+<!-- BOOKING CTA -->
+
 <section class="section">
+
     <div class="container">
 
         <div class="booking-banner">
@@ -228,34 +353,53 @@
         </div>
 
     </div>
+
 </section>
+
+<!-- FLOATING WHATSAPP -->
+
 <a
     href="https://wa.me/254185009491?text=Hello%20Gem%20Physiotherapy%2C%20I%20would%20like%20to%20make%20an%20enquiry."
     class="floating-whatsapp"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Chat with Gem Physiotherapy on WhatsApp"
->
+    aria-label="Chat with Gem Physiotherapy on WhatsApp">
+
     <span class="whatsapp-icon">☏</span>
     <span>Chat with us</span>
+
 </a>
+
+<!-- FOOTER -->
+
 <footer>
+
     <div class="container footer-content">
 
         <div>
+
             <h3>Gem Physiotherapy</h3>
+
             <p>And Wellness Clinic</p>
+
         </div>
 
         <div>
+
             <p>Professional Care. Better Movement. Better Living.</p>
-            <p>&copy; 2026 Gem Physiotherapy and Wellness Clinic.</p>
+
+            <p>
+                &copy; 2026 Gem Physiotherapy and Wellness Clinic.
+                All rights reserved.
+            </p>
+
         </div>
 
     </div>
+
 </footer>
 
-<script src="js/script.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
