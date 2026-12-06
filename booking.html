@@ -5,11 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Book a physiotherapy appointment at Gem Physiotherapy and Wellness Clinic.">
+    <meta name="description" content="Book a physiotherapy appointment at Gem Physiotherapy and Wellness Clinic, Kose Heights, Hurlingham, Nairobi.">
 
     <title>Book Appointment | Gem Physiotherapy and Wellness Clinic</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,6 +59,7 @@
         .booking-form p {
             color: #666;
             margin-bottom: 25px;
+            line-height: 1.7;
         }
 
         .form-group {
@@ -81,6 +82,7 @@
             font-family: inherit;
             font-size: 15px;
             box-sizing: border-box;
+            background: white;
         }
 
         .form-group input:focus,
@@ -141,6 +143,35 @@
             margin-top: 25px;
             border-radius: 5px;
             color: #333;
+            line-height: 1.7;
+        }
+
+        .booking-info > p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .booking-location {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .booking-location h3 {
+            color: var(--blue);
+            margin-bottom: 10px;
+        }
+
+        .directions-link {
+            display: inline-block;
+            margin-top: 12px;
+            color: var(--blue);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .directions-link:hover {
+            text-decoration: underline;
         }
 
         @media(max-width: 800px) {
@@ -162,12 +193,14 @@
 
 <body>
 
+<!-- HEADER -->
 
 <header>
     <div class="container navbar">
 
         <a href="index.html" class="logo">
-            <img src="images/logo.webp" alt="Gem Physiotherapy Logo">
+            <img src="logo.webp" alt="Gem Physiotherapy Logo">
+
             <div class="logo-text">
                 GEM PHYSIOTHERAPY
                 <span>AND WELLNESS CLINIC</span>
@@ -179,31 +212,41 @@
                 aria-label="Open navigation menu"
                 aria-expanded="false"
                 aria-controls="navLinks">
+
             <span></span>
             <span></span>
             <span></span>
+
         </button>
 
         <nav class="nav-links" id="navLinks">
             <a href="index.html">Home</a>
             <a href="about.html">About Us</a>
             <a href="services.html">Services</a>
-            <a href="booking.html">Book Appointment</a>
+            <a href="booking.html" class="active">Book Appointment</a>
             <a href="contact.html">Contact</a>
         </nav>
 
     </div>
 </header>
 
+<!-- PAGE BANNER -->
 
 <section class="page-banner">
     <h1>Book an Appointment</h1>
-    <p>Take the first step towards better movement and a healthier life.</p>
+
+    <p>
+        Take the first step towards better movement and a healthier life.
+    </p>
 </section>
+
+<!-- BOOKING SECTION -->
 
 <section class="booking-section">
 
     <div class="booking-layout">
+
+        <!-- BOOKING FORM -->
 
         <div class="booking-form">
 
@@ -218,6 +261,7 @@
 
                 <div class="form-group">
                     <label for="fullName">Full Name *</label>
+
                     <input
                         type="text"
                         id="fullName"
@@ -230,6 +274,7 @@
 
                 <div class="form-group">
                     <label for="phone">Phone Number *</label>
+
                     <input
                         type="tel"
                         id="phone"
@@ -244,31 +289,62 @@
                     <label for="service">Select Service *</label>
 
                     <select id="service" name="service" required>
+
                         <option value="">Choose a service</option>
-                        <option value="Orthopaedic and Musculoskeletal Physiotherapy">Orthopaedic and Musculoskeletal Physiotherapy</option>
-                        <option value="Back and Neck Pain Management">Back and Neck Pain Management</option>
-                        <option value="Joint and Muscle Pain Rehabilitation">Joint and Muscle Pain Rehabilitation</option>
-                        <option value="Sports Injury Rehabilitation">Sports Injury Rehabilitation</option>
-                        <option value="Neurological Rehabilitation">Neurological Rehabilitation</option>
-                        <option value="Postural Correction and Ergonomic Advice">Postural Correction and Ergonomic Advice</option>
-                        <option value="Other / Not Sure">Other / Not Sure</option>
+
+                        <option value="Orthopaedic and Musculoskeletal Physiotherapy">
+                            Orthopaedic and Musculoskeletal Physiotherapy
+                        </option>
+
+                        <option value="Back and Neck Pain Management">
+                            Back and Neck Pain Management
+                        </option>
+
+                        <option value="Joint and Muscle Pain Rehabilitation">
+                            Joint and Muscle Pain Rehabilitation
+                        </option>
+
+                        <option value="Sports Injury Rehabilitation">
+                            Sports Injury Rehabilitation
+                        </option>
+
+                        <option value="Neurological Rehabilitation">
+                            Neurological Rehabilitation
+                        </option>
+
+                        <option value="Postural Correction and Ergonomic Advice">
+                            Postural Correction and Ergonomic Advice
+                        </option>
+
+                        <option value="Other / Not Sure">
+                            Other / Not Sure
+                        </option>
+
                     </select>
                 </div>
 
                 <div class="form-group">
                     <label for="date">Preferred Appointment Date *</label>
-                    <input type="date" id="date" name="date" required>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        required
+                    >
                 </div>
 
                 <div class="form-group">
                     <label for="time">Preferred Appointment Time</label>
 
                     <select id="time" name="time">
+
                         <option value="">Select preferred time</option>
                         <option value="Morning">Morning</option>
                         <option value="Afternoon">Afternoon</option>
                         <option value="Evening">Evening</option>
                         <option value="Any available time">Any available time</option>
+
                     </select>
                 </div>
 
@@ -290,11 +366,14 @@
 
             <div class="booking-note">
                 <strong>Important:</strong>
+
                 This is an appointment request. The clinic will contact
                 you to confirm the date and availability.
             </div>
 
         </div>
+
+        <!-- CLINIC CONTACT INFORMATION -->
 
         <aside class="booking-info">
 
@@ -307,7 +386,10 @@
 
             <div class="contact-detail">
                 <strong>Phone / WhatsApp</strong><br>
-                <a href="tel:+254185009491">+254 185 009 491</a>
+
+                <a href="tel:+254185009491">
+                    +254 185 009 491
+                </a>
             </div>
 
             <a href="tel:+254185009491" class="call-button">
@@ -325,9 +407,31 @@
 
             <div class="contact-detail">
                 <strong>Email Address</strong><br>
+
                 <a href="mailto:gemwellness5@gmail.com">
                     gemwellness5@gmail.com
                 </a>
+            </div>
+
+            <div class="booking-location">
+
+                <h3>Our Location</h3>
+
+                <p>
+                    Kose Heights,<br>
+                    Hurlingham, Argwings Kodhek Road,<br>
+                    Nairobi, Kenya.
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Kose+Heights%2C+Argwings+Kodhek+Road%2C+Hurlingham%2C+Nairobi%2C+Kenya"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="directions-link"
+                >
+                    Get Directions on Google Maps →
+                </a>
+
             </div>
 
         </aside>
@@ -335,6 +439,9 @@
     </div>
 
 </section>
+
+<!-- FLOATING WHATSAPP -->
+
 <a
     href="https://wa.me/254185009491?text=Hello%20Gem%20Physiotherapy%2C%20I%20would%20like%20to%20make%20an%20enquiry."
     class="floating-whatsapp"
@@ -345,7 +452,11 @@
     <span class="whatsapp-icon">☏</span>
     <span>Chat with us</span>
 </a>
+
+<!-- FOOTER -->
+
 <footer>
+
     <div class="container footer-content">
 
         <div>
@@ -354,15 +465,82 @@
         </div>
 
         <div>
-            <p>Call: <a href="tel:+254185009491">+254 185 009 491</a></p>
-            <p>Email: <a href="mailto:gemwellness5@gmail.com">gemwellness5@gmail.com</a></p>
-            <p>&copy; 2026 Gem Physiotherapy and Wellness Clinic. All rights reserved.</p>
+            <p>
+                Call:
+                <a href="tel:+254185009491">
+                    +254 185 009 491
+                </a>
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:gemwellness5@gmail.com">
+                    gemwellness5@gmail.com
+                </a>
+            </p>
+
+            <p>
+                &copy; 2026 Gem Physiotherapy and Wellness Clinic.
+                All rights reserved.
+            </p>
         </div>
 
     </div>
+
 </footer>
 
-<script src="js/script.js"></script>
+<script src="script.js"></script>
+
+<!-- DATE VALIDATION AND WHATSAPP BOOKING -->
+
+<script>
+    // Prevent past appointment dates
+    const dateInput = document.getElementById("date");
+
+    const today = new Date();
+    const localToday = new Date(
+        today.getTime() - today.getTimezoneOffset() * 60000
+    ).toISOString().split("T")[0];
+
+    dateInput.min = localToday;
+
+    // Submit appointment request through WhatsApp
+    document.getElementById("bookingForm").addEventListener("submit", function(e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById("fullName").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const service = document.getElementById("service").value;
+        const date = document.getElementById("date").value;
+        const time = document.getElementById("time").value || "Not specified";
+        const message = document.getElementById("message").value.trim() || "No additional details";
+
+        if (!name || !phone || !service || !date) {
+            alert("Please complete all required fields.");
+            return;
+        }
+
+        const whatsappMessage =
+            "Hello Gem Physiotherapy and Wellness Clinic,\n\n" +
+            "I would like to request a physiotherapy appointment.\n\n" +
+            "Full Name: " + name + "\n" +
+            "Phone Number: " + phone + "\n" +
+            "Service: " + service + "\n" +
+            "Preferred Date: " + date + "\n" +
+            "Preferred Time: " + time + "\n" +
+            "Concern: " + message + "\n\n" +
+            "Please confirm appointment availability.\n\n" +
+            "Thank you.";
+
+        const whatsappURL =
+            "https://wa.me/254185009491?text=" +
+            encodeURIComponent(whatsappMessage);
+
+        window.open(whatsappURL, "_blank");
+
+    });
+</script>
 
 </body>
 </html>
